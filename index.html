@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="cs" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ali Baba Döner Kebab | Dukelských hrdinů, Holešovice</title>
+  <meta name="description" content="Ali Baba Döner Kebab na ulici Dukelských hrdinů 769/32, Praha 7 – Holešovice. Telecí i kuřecí kebab, falafel, halloumi a smažený sýr." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            olive: '#191B16',
+            sand: '#F7F4EC',
+            terracotta: '#C24B28',
+            saffron: '#DBA032',
+          },
+          fontFamily: {
+            serif: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-sand text-olive font-sans antialiased selection:bg-terracotta selection:text-white">
+  <header class="sticky top-0 z-40 bg-sand/95 backdrop-blur border-b border-olive/10">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 min-w-0">
+        <span class="w-9 h-9 rounded-xl bg-terracotta text-white flex items-center justify-center font-serif font-bold text-lg shrink-0">A</span>
+        <div class="truncate">
+          <div class="font-serif font-bold text-base sm:text-lg leading-none text-olive truncate">Ali Baba Döner Kebab</div>
+          <div class="text-[11px] uppercase tracking-widest text-olive/60 font-medium">Dukelských hrdinů · Holešovice</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-olive/80">
+        <a href="#speciality" class="hover:text-terracotta transition">Nabídka</a>
+        <a href="#menu" class="hover:text-terracotta transition">Jídelní lístek</a>
+        <a href="#kontakt" class="hover:text-terracotta transition">Kontakt & Mapa</a>
+      </nav>
+
+      <a href="tel:+420608200863" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-terracotta text-white text-xs sm:text-sm font-semibold hover:bg-terracotta/90 transition shrink-0">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        <span class="hidden sm:inline">+420 608 200 863</span>
+        <span class="sm:hidden">Zavolat</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="pt-8 pb-12 sm:py-16 border-b border-olive/10">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-7 space-y-5">
+          <div class="inline-flex flex-wrap items-center gap-2 text-xs font-semibold px-3 py-1.5 rounded-full bg-saffron/20 text-olive border border-saffron/40">
+            <span class="text-terracotta font-bold">★ 4,4 (1 006 recenzí)</span>
+            <span>·</span>
+            <span>Dukelských hrdinů 769/32</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl font-bold leading-[1.08] text-olive">
+            Telecí i kuřecí kebab, falafel a halloumi u Strossmayerova náměstí
+          </h1>
+
+          <p class="text-base sm:text-lg text-olive/80 leading-relaxed max-w-xl">
+            Oblíbená holešovická zastávka na poctivý dürüm, sendvič, kebab talíř i tradiční ayran. Rychlá obsluha každý den od dopoledne až do večera.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-1">
+            <a href="#menu" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-terracotta text-white font-semibold text-sm hover:bg-terracotta/90 transition shadow-sm">
+              Prohlédnout ceník
+            </a>
+            <a href="tel:+420608200863" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-xl border border-olive/20 bg-white text-olive font-semibold text-sm hover:border-terracotta transition">
+              Zavolat: 608 200 863
+            </a>
+          </div>
+        </div>
+
+        <div class="md:col-span-5">
+          <div class="aspect-[16/10] sm:aspect-[4/3] rounded-2xl bg-gradient-to-br from-olive/5 via-saffron/15 to-terracotta/10 border-2 border-dashed border-olive/25 flex flex-col items-center justify-center p-6 text-center">
+            <div class="w-12 h-12 rounded-full bg-white border border-olive/10 flex items-center justify-center mb-3 shadow-sm">
+              <svg class="w-6 h-6 text-terracotta" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <p class="font-serif font-bold text-lg text-olive">Prostor pro Vaši reálnou fotografii</p>
+            <p class="text-xs text-olive/65 mt-1 max-w-xs">Sem umístíme autentické fotky provozovny, kebabu na rožni i Vašich talířů.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section id="speciality" class="py-10 bg-white/70 border-b border-olive/10">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 grid sm:grid-cols-3 gap-4 text-sm">
+        <div class="p-5 rounded-2xl bg-sand border border-olive/10">
+          <div class="font-serif font-bold text-lg text-terracotta mb-1">Telecí & Kuřecí</div>
+          <p class="text-olive/75">Šťavnaté maso v tortile, pita chlebu, boxu nebo na velkém talíři s rýží či hranolky.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-sand border border-olive/10">
+          <div class="font-serif font-bold text-lg text-terracotta mb-1">Halloumi, Falafel & Sýr</div>
+          <p class="text-olive/75">Bohatý výběr bezmasých variant včetně klasického smaženého sýra s hranolky.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-sand border border-olive/10">
+          <div class="font-serif font-bold text-lg text-terracotta mb-1">Skvělá dostupnost</div>
+          <p class="text-olive/75">Po–Pá 10:30–22:30 a víkendy 11:30–22:00 kousek od tramvají u Strossmayerova náměstí.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="py-14">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-7">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Výběr z menu</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-olive mt-1">Jídelní lístek & Ceny</h2>
+          </div>
+          <p class="text-xs text-olive/60">Čerstvá zelenina a dresink dle Vaší volby</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2 mb-7">
+          <button onclick="showTab('kebab')" id="tab-kebab" class="menu-tab px-4 py-2 rounded-full text-sm font-semibold bg-terracotta text-white transition">Kebab & Dürüm</button>
+          <button onclick="showTab('vege')" id="tab-vege" class="menu-tab px-4 py-2 rounded-full text-sm font-semibold bg-white border border-olive/15 text-olive hover:border-terracotta transition">Falafel, Halloumi & Sýr</button>
+          <button onclick="showTab('napoje')" id="tab-napoje" class="menu-tab px-4 py-2 rounded-full text-sm font-semibold bg-white border border-olive/15 text-olive hover:border-terracotta transition">Nápoje</button>
+        </div>
+
+        <div id="panel-kebab" class="menu-panel grid sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-white border border-olive/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-bold text-base">Kebab box klasik</h3>
+              <p class="text-xs text-olive/65 mt-0.5">Maso, hranolky nebo salát, dresink v praktickém boxu</p>
+            </div>
+            <span class="font-bold text-terracotta whitespace-nowrap">~175 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-olive/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-bold text-base">Kebab box se sýrem</h3>
+              <p class="text-xs text-olive/65 mt-0.5">Oblíbený box doplněný o porci sýra</p>
+            </div>
+            <span class="font-bold text-terracotta whitespace-nowrap">~185 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-olive/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-bold text-base">Telecí / kuřecí dürüm nebo sendvič</h3>
+              <p class="text-xs text-olive/65 mt-0.5">Tortila nebo pita chléb s čerstvou zeleninou a masem</p>
+            </div>
+            <span class="font-bold text-terracotta whitespace-nowrap">199–219 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-olive/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-bold text-base">Kebab talíř s hranolky nebo rýží</h3>
+              <p class="text-xs text-olive/65 mt-0.5">Bohatá porce masa, salátu, přílohy a omáčky</p>
+            </div>
+            <span class="font-bold text-terracotta whitespace-nowrap">199–209 Kč</span>
+          </div>
+        </div>
+
+        <div id="panel-vege" class="menu-panel hidden grid sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-white border border-olive/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-bold text-base">Falafel dürüm</h3>
+              <p class="text-xs text-olive/65 mt-0.5">Křupavé cizrnové kuličky, zelenina a omáčka v tortile</p>
+            </div>
+            <span class="font-bold text-terracotta whitespace-nowrap">169–209 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-olive/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-bold text-base">Halloumi dürüm</h3>
+              <p class="text-xs text-olive/65 mt-0.5">Grilovaný kyperský sýr halloumi se zeleninou v tortile</p>
+            </div>
+            <span class="font-bold text-terracotta whitespace-nowrap">175–209 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-olive/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-bold text-base">Halloumi talíř</h3>
+              <p class="text-xs text-olive/65 mt-0.5">Porce grilovaného halloumi s přílohou a salátem</p>
+            </div>
+            <span class="font-bold text-terracotta whitespace-nowrap">195–229 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-olive/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-bold text-base">Falafel talíř</h3>
+              <p class="text-xs text-olive/65 mt-0.5">Falafel s přílohou, salátem a dresinkem</p>
+            </div>
+            <span class="font-bold text-terracotta whitespace-nowrap">199–219 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-olive/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-bold text-base">Smažený sýr s hranolky</h3>
+              <p class="text-xs text-olive/65 mt-0.5">Zlatavý smažený sýr s hranolky a dresinkem</p>
+            </div>
+            <span class="font-bold text-terracotta whitespace-nowrap">185–219 Kč</span>
+          </div>
+        </div>
+
+        <div id="panel-napoje" class="menu-panel hidden grid sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-white border border-olive/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-bold text-base">Ayran</h3>
+              <p class="text-xs text-olive/65 mt-0.5">Tradiční osvěžující jogurtový nápoj ke kebabu</p>
+            </div>
+            <span class="font-bold text-terracotta whitespace-nowrap">45–49 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-olive/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-bold text-base">Pepsi 0,5 l</h3>
+              <p class="text-xs text-olive/65 mt-0.5">Vychlazená láhev s sebou i k jídlu</p>
+            </div>
+            <span class="font-bold text-terracotta whitespace-nowrap">55–59 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-olive/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-bold text-base">Voda Aquila</h3>
+              <p class="text-xs text-olive/65 mt-0.5">Neperlivá / jemně perlivá</p>
+            </div>
+            <span class="font-bold text-terracotta whitespace-nowrap">45 Kč</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="kontakt" class="py-14 bg-white border-t border-olive/10">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-8 items-start">
+        <div class="md:col-span-5 space-y-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Holešovice · Praha 7</span>
+            <h2 class="font-serif text-3xl font-bold text-olive mt-1">Ali Baba Döner Kebab</h2>
+          </div>
+          <div class="space-y-3 text-sm">
+            <div class="p-4 rounded-xl bg-sand border border-olive/10">
+              <div class="font-semibold">Adresa</div>
+              <div class="text-olive/80">Dukelských hrdinů 769/32, 170 00 Praha 7 – Holešovice</div>
+            </div>
+            <div class="p-4 rounded-xl bg-sand border border-olive/10">
+              <div class="font-semibold">Otevírací doba</div>
+              <div class="text-olive/80">Pondělí – Pátek: 10:30 – 22:30</div>
+              <div class="text-olive/80">Sobota – Neděle: 11:30 – 22:00</div>
+            </div>
+            <div class="p-4 rounded-xl bg-sand border border-olive/10">
+              <div class="font-semibold">Telefon</div>
+              <a href="tel:+420608200863" class="text-terracotta font-bold text-base hover:underline">+420 608 200 863</a>
+            </div>
+          </div>
+          <a href="https://maps.google.com/?q=Dukelských+hrdinů+769/32,+170+00+Praha+7" target="_blank" rel="noopener" class="w-full sm:w-auto inline-flex items-center justify-center px-5 py-3 rounded-xl bg-olive text-white text-sm font-semibold hover:bg-olive/90 transition">
+            Otevřít v Google Mapách
+          </a>
+        </div>
+        <div class="md:col-span-7">
+          <div class="rounded-2xl overflow-hidden border border-olive/15 shadow-sm h-72 sm:h-96 bg-sand">
+            <iframe
+              title="Mapa Ali Baba Döner Kebab"
+              src="https://www.google.com/maps?q=Dukelsk%C3%BDch+hrdin%C5%AF+769/32,+Praha+7&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-olive text-sand/80 pt-8 pb-24 sm:py-10 text-xs">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-center sm:text-left">
+      <div>© Ali Baba Döner Kebab · Dukelských hrdinů 769/32, Praha 7</div>
+      <div class="text-sand/55">Ukázkový návrh webu · Fotografie budou nahrazeny reálnými snímky podniku</div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Bar -->
+  <div class="sm:hidden fixed bottom-0 inset-x-0 z-50 bg-sand/95 backdrop-blur border-t border-olive/15 px-4 py-2.5 flex gap-2.5">
+    <a href="tel:+420608200863" class="flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-xl bg-terracotta text-white font-semibold text-sm">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+      <span>Zavolat</span>
+    </a>
+    <a href="https://maps.google.com/?q=Dukelských+hrdinů+769/32,+170+00+Praha+7" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-xl bg-olive text-white font-semibold text-sm">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+      <span>Mapa</span>
+    </a>
+  </div>
+
+  <script>
+    function showTab(name) {
+      document.querySelectorAll('.menu-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('panel-' + name).classList.remove('hidden');
+      document.querySelectorAll('.menu-tab').forEach(btn => {
+        btn.classList.remove('bg-terracotta', 'text-white');
+        btn.classList.add('bg-white', 'border', 'border-olive/15', 'text-olive');
+      });
+      const active = document.getElementById('tab-' + name);
+      active.classList.add('bg-terracotta', 'text-white');
+      active.classList.remove('bg-white', 'border', 'border-olive/15', 'text-olive');
+    }
+  </script>
+</body>
+</html>
